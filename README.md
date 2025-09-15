@@ -30,7 +30,7 @@ ShareRide is a feature-rich project built using modern web and mobile technologi
   - Google Cloud Platform
   - Node Package Manager
 
-## \<a name="features"\>🔖Features\</a\>
+##  🔖Features
 
 🔖 **Onboarding Flow:** *Seamless user registration and setup process for easy account creation.*
 
