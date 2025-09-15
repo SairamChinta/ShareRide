@@ -115,7 +115,7 @@ npm run dev
   - **Frontend**: Visit [http://localhost:5173](https://www.google.com/search?q=http://localhost:5173) (default React development server port).
   - **Backend**: The backend server will typically run on [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000). Adjust the backend port if configured otherwise.
 
-## \<a name="environment-variables"\>🌏Environment Variables\</a\>
+## 🌏Environment Variables
 
 Ensure to set up the required environment variables for both `Frontend` and `Backend`.
 
